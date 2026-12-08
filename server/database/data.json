@@ -1,0 +1,154 @@
+{
+  "users": [
+    {
+      "id": "usr_1",
+      "name": "Alex Rivera",
+      "email": "alex@founderlink.dev",
+      "password": "password123",
+      "role": "Full-Stack Engineer & AI Researcher",
+      "headline": "Ex-Stripe engineer building next-gen AI developer tooling",
+      "bio": "Passionate software architect with 6+ years building distributed cloud systems and fine-tuning LLMs. Looking for a growth-oriented business co-founder.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "PyTorch",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "location": "San Francisco, CA (Remote)",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "experience": "6 years in tech (4 yrs at Stripe, 2 yrs at AI startup)",
+      "education": "B.S. Computer Science, Stanford University"
+    },
+    {
+      "id": "usr_2",
+      "name": "Sarah Chen",
+      "email": "sarah@founderlink.dev",
+      "password": "password123",
+      "role": "Product Strategist & FinTech Specialist",
+      "headline": "Former Goldman Sachs analyst, built fintech products with 200k+ MAU",
+      "bio": "Growth and product-focused entrepreneur with deep expertise in financial compliance, unit economics, and venture fundraising.",
+      "skills": [
+        "Product Strategy",
+        "FinTech",
+        "Financial Modeling",
+        "Go-To-Market",
+        "Venture Capital"
+      ],
+      "location": "New York, NY (Hybrid)",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+      "experience": "5 years (FinTech Operations & Product Lead)",
+      "education": "MBA, Harvard Business School"
+    },
+    {
+      "id": "usr_3",
+      "name": "Marcus Vance",
+      "email": "marcus@founderlink.dev",
+      "password": "password123",
+      "role": "Lead Product Designer & UI/UX Director",
+      "headline": "Design system expert creating delightful user experiences",
+      "bio": "Designer turned founder. Obsessed with micro-interactions, high-converting onboarding flows, and sleek minimalist aesthetics.",
+      "skills": [
+        "UI/UX Design",
+        "Figma",
+        "Design Systems",
+        "User Research",
+        "Frontend Prototyping"
+      ],
+      "location": "Austin, TX (Remote)",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "experience": "7 years in design leadership",
+      "education": "B.A. Graphic Design, RISD"
+    },
+    {
+      "id": "usr_1786903507832",
+      "name": "David Kim",
+      "email": "david@founderlink.dev",
+      "password": "password123",
+      "role": "ML Engineer",
+      "headline": "ML Engineer",
+      "bio": "Passionate about building scalable products and collaborating with ambitious entrepreneurs.",
+      "skills": [
+        "Startup Enthusiast"
+      ],
+      "location": "Remote",
+      "experience": "Entrepreneur / Builder",
+      "education": "Self-taught & University",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=David%20Kim"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_1786903532367",
+      "title": "DataForge AI",
+      "tagline": "Automated synthetic dataset generation",
+      "category": "Artificial Intelligence",
+      "stage": "Idea Stage",
+      "equity": "Negotiable Equity",
+      "location": "Remote",
+      "requiredRoles": [],
+      "requiredSkills": [],
+      "description": "Building high fidelity synthetic data pipelines.",
+      "authorId": "usr_1",
+      "authorName": "Alex Rivera",
+      "authorHeadline": "Startup Enthusiast",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+      "authorEmail": "alex@founderlink.dev",
+      "createdAt": "2026-08-16"
+    },
+    {
+      "id": "post_1",
+      "title": "NeuroFlow – Autonomous Code Refactoring & Tech Debt Remediation",
+      "tagline": "AI agent that inspects legacy codebases, runs regression tests, and submits clean PRs automatically.",
+      "category": "Artificial Intelligence",
+      "stage": "Prototype / MVP",
+      "equity": "35% Equity",
+      "location": "Remote / Worldwide",
+      "requiredRoles": [
+        "Business Co-founder / CEO",
+        "Head of Growth"
+      ],
+      "requiredSkills": [
+        "B2B SaaS Sales",
+        "Enterprise GTM",
+        "Venture Fundraising",
+        "Developer Marketing"
+      ],
+      "description": "Legacy code maintenance costs enterprises over $300B annually. NeuroFlow connects directly to GitHub repositories, analyzes architecture bottlenecks, generates safe automated refactoring pull requests, and runs sandboxed tests to verify zero regressions.",
+      "authorId": "usr_1",
+      "authorName": "Alex Rivera",
+      "authorHeadline": "Ex-Stripe engineer building next-gen AI developer tooling",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "authorEmail": "alex@founderlink.dev",
+      "createdAt": "2026-08-10"
+    },
+    {
+      "id": "post_3",
+      "title": "AuraHealth – Personalized Continuous Biomarker & Sleep Intelligence",
+      "tagline": "Merging wearable sensor streams with custom AI nutrition and circadian cycle optimization.",
+      "category": "HealthTech",
+      "stage": "Idea Stage",
+      "equity": "50% Equal Split",
+      "location": "Austin / Remote",
+      "requiredRoles": [
+        "Full-Stack Mobile Engineer",
+        "Biomedical Data Scientist"
+      ],
+      "requiredSkills": [
+        "React Native / Flutter",
+        "Python",
+        "HealthKit / Wearable APIs",
+        "Data Visualization"
+      ],
+      "description": "Current health trackers give users endless numbers but zero actionable insights. AuraHealth synthesizes Oura, Apple Watch, and CGM data into real-time personalized recommendations for cognitive focus, sleep depth, and metabolic health.",
+      "authorId": "usr_3",
+      "authorName": "Marcus Vance",
+      "authorHeadline": "Lead Product Designer & UI/UX Director",
+      "authorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "authorEmail": "marcus@founderlink.dev",
+      "createdAt": "2026-08-14"
+    }
+  ]
+}
